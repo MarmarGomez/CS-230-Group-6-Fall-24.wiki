@@ -1,3 +1,9 @@
 ### Item 1: Ethical Business Plan
 
-> test
+***
+
+# Company Name
+> WorkSync
+
+# Long Term Vision Statements
+> statement 1
