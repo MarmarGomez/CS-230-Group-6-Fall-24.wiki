@@ -27,6 +27,9 @@ Worksync’s mission is to bring a platform that enables great communication and
 
 
 ## C. Strategy with Ethical Impacts AND Ethical Safeguards:
-
+### C1 - OKRS:
+1. Worksync’s main objective for this application is to increase the adoption of and engagement for our remote work productivity app by improving ease of use through the feedback given by our diverse number of users. In order to achieve a 15% increase in daily active users within 3 months.
+2. WorkSync will strive to increase employee productivity by 25% within the next 6 months using the data collected from the monitoring software.
+3. Worksync's key Objective and Key Result (OKR) will be to achieve at least 80% employee satisfaction with the data transparency.
 
 ## idk
