@@ -36,5 +36,12 @@ Worksync’s mission is to bring a platform that enables great communication and
 2. One way to measure the results of the OKR would be to measure the delta in overall employee productivity between the beginning of WorkSync’s implementation and the end of 6 months. This would be calculated by looking at the changes in amount of assignments completed, deadlines met, and overall employee output. All this can be calculated by looking at the data collected by WorkSync’s software
 3. We would send out feedback questionnaires to the employees. These questionnaires would give the employees a chance to voice out any concerns or complaints about specific data being collected. If there are too many complaints, then changes in the data collected will have to be made
 
+### C3 - Ethical Impact(s)/Issue(s):
+1. One of the major issues would be privacy and data security, since the app tracks user activity, screen time, and task progress, some of the data from these categories could contain sensitive information like personal info on the employees or their non-work activities
+2. Another major concern is the bias that the app could have when tracking productivity, the app may not take into account the various different work styles or personal situations of employees. Which could unfairly penalize employees for situations that are out of their control.
+3. Considering our OKR, in order to boost the efficiency and productivity by 35% we will need to gather a lot of data from the user. Such instances of this collection will be the type of apps used, key strokes, and daily trends. So with so much process of data needed in order to provide the best platform, some ethical issues that can arrive are privacy concerns and data leakage
+4. One of the concerns is the potential violation of employee privacy, where the monitoring can infringe on personal time and space.
+5. Lastly are the concerns of consent and transparency when it comes to using our app. Some of the terms that come with using our app may not be clear to every user, like what kind of data is being collected or how said data will be used, which can lead to erosion of trust between us and our customers and internal strife in companies.
+6. One possible ethical issue arising from the technology could be that the data collected from the employees could be used against them in an effort to suspend or even fire them.
 
 ## idk
