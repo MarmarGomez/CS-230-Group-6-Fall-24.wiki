@@ -3,11 +3,18 @@
 ***
 
 
-###  Company Name
+##   A. Company Name
 > WorkSync
 
-###  Long Term Vision Statements
-> statement 1
+##  B. Long Term Vision Statements
+### Goals:
+> dfgdffgh
+
+### Idea Origination:
+> During the Pandemic, many people began working from home in an effort to reduce social contact. This meant that employees were able to perform their duties remotely on a home workstation. Being in this kind of environment can lead to workers becoming more easily distracted, lowering productivity. The technology that WorkSync offers will help employees who are continuing remote work by allowing them to focus more on their work.
+
+
 # test
+
 
 ## idk
