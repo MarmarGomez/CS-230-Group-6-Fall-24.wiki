@@ -31,4 +31,10 @@ Worksync’s mission is to bring a platform that enables great communication and
 2. WorkSync will strive to increase employee productivity by 25% within the next 6 months using the data collected from the monitoring software.
 3. Worksync's key Objective and Key Result (OKR) will be to achieve at least 80% employee satisfaction with the data transparency.
 
+### C2 - Metrics:
+1. We would conduct monthly users feedbacks surveys to measure user satisfaction with usability on certain features of the app
+2. One way to measure the results of the OKR would be to measure the delta in overall employee productivity between the beginning of WorkSync’s implementation and the end of 6 months. This would be calculated by looking at the changes in amount of assignments completed, deadlines met, and overall employee output. All this can be calculated by looking at the data collected by WorkSync’s software
+3. We would send out feedback questionnaires to the employees. These questionnaires would give the employees a chance to voice out any concerns or complaints about specific data being collected. If there are too many complaints, then changes in the data collected will have to be made
+
+
 ## idk
