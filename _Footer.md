@@ -53,5 +53,3 @@ Worksync’s mission is to bring a platform that enables great communication and
 6. Worksync should prioritize transparency, allowing employees to easily view their data and how its being used, allow employees to provide feedback on the app’s features and opt-out of some data collection that isn’t necessary
 
 
-
-## idk
