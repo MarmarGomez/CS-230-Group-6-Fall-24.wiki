@@ -10,8 +10,7 @@ WorkSync
 ### Goals:
 1. Boost Employee Productivity and Efficiency
 2. Facilitate Seamless Collaboration and Communication
-
-
+3. Ensure Data Transparency and Privacy Compliance
 
 
 ### Idea Origination:
