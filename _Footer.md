@@ -4,7 +4,7 @@
 
 
 ##   A. Company Name
-> WorkSync
+WorkSync
 
 ##  B. Long Term Vision Statements
 ### Goals:
