@@ -9,6 +9,8 @@
 ##  B. Long Term Vision Statements
 ### Goals:
 > 1. Boost Employee Productivity and Efficiency
+2. Facilitate Seamless Collaboration and Communication
+
 
 
 
