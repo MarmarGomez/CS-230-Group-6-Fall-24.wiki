@@ -26,7 +26,7 @@ Worksync’s mission is to bring a platform that enables great communication and
 3. How can we maintain trust and transparency between the employees and employers regarding the collection of data?
 
 
-# test
+# C. Strategy with Ethical Impacts AND Ethical Safeguards:
 
 
 ## idk
