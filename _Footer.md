@@ -44,4 +44,14 @@ Worksync’s mission is to bring a platform that enables great communication and
 5. Lastly are the concerns of consent and transparency when it comes to using our app. Some of the terms that come with using our app may not be clear to every user, like what kind of data is being collected or how said data will be used, which can lead to erosion of trust between us and our customers and internal strife in companies.
 6. One possible ethical issue arising from the technology could be that the data collected from the employees could be used against them in an effort to suspend or even fire them.
 
+### C4 - Ethical Safeguards:
+1. To address the first ethical impact, we first implement data minimization by only collecting necessary information and lowering the amount of personal data being collected to ensure the data privacy system is within regulation we will collaborate with experts so that it is within the C.C.P.A’s regulation. Role based access control will also be implemented so that only relevant employees can access sensitive info. Employees are also given the ability to opt out of certain tracking features without risk of penalty. We will also be tracking the feedback and opt-in rates so that employees are comfortable with the level of transparency as well as giving us the necessary assessment to tweak parts of the app.
+2. To lessen the amount of bias in the app, we made customizable productivity metrics to accommodate the different work styles of employees to avoid penalizing employees for situations that they can’t control. We also implemented bias audits to ensure the algorithms are fair and adapt to diverse employee needs
+3. Despites the ethical issues that can arise during achieving our milestone, we can create several safeguards to avoid or lower the risk of privacy and data concerns. Such as building a professional code of ethics to help guide our development team to take into account these ethical concerns.
+4. To ensure the transparency and consent are properly shown and given, our terms of service will be short and straight to the point. Mainly what kind of data is being collected, how said data will be used, and the people who will have access to the data
+5. One potential safeguard to reduce the ethical issues would be to allow the employees to choose what type of data is collected and what it can be used for
+6. Worksync should prioritize transparency, allowing employees to easily view their data and how its being used, allow employees to provide feedback on the app’s features and opt-out of some data collection that isn’t necessary
+
+
+
 ## idk
