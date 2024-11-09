@@ -50,8 +50,10 @@ Worksync’s mission is to bring a platform that enables great communication and
 3. Despites the ethical issues that can arise during achieving our milestone, we can create several safeguards to avoid or lower the risk of privacy and data concerns. Such as building a professional code of ethics to help guide our development team to take into account these ethical concerns.
 4. To ensure the transparency and consent are properly shown and given, our terms of service will be short and straight to the point. Mainly what kind of data is being collected, how said data will be used, and the people who will have access to the data
 5. One potential safeguard to reduce the ethical issues would be to allow the employees to choose what type of data is collected and what it can be used for
-6. Worksync should prioritize transparency, allowing employees to easily view their data and how its being used, allow employees to provide feedback on the app’s features and opt-out of some data collection that isn’t necessary
+6. WorkSync should prioritize transparency, allowing employees to easily view their data and how its being used, allow employees to provide feedback on the app’s features and opt-out of some data collection that isn’t necessary
 
+
+#    Item 2: Cultural Policy 
 
 
 
