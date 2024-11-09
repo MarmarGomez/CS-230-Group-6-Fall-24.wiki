@@ -55,5 +55,7 @@ Worksync’s mission is to bring a platform that enables great communication and
 
 #    Item 2: Cultural Policy 
 
+##   A. Core Values
 
+At WorkSync, we want to be recognized as a company that fosters productivity without sacrificing employee well-being. As such our core values mainly center around transparency, innovation, user empowerment, collaboration, and accountability. WorkSync prioritizes transparency by ensuring our users are well informed on what kind of data is collected and what it’s being used for. Innovation drives us to always improve and adapt our product to the constant changes to the remote working environment. User empowerment is a key value to our main objective as technology should enable individuals to perform at their peak, and as employees shouldn’t be hindered by difficulty of use nor unoptimized features of the product.
 
