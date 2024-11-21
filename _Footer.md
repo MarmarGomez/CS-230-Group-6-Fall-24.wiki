@@ -100,3 +100,9 @@ Empowerment through transparency and innovation
 
 
 3. Joy Buolamwini - Ms Buolamwini is a computer scientist and digital activist who founded the Algorithmic Justice League, which is an organization that aims to combat bias in artificial intelligence. Ms. Buolamwini’s knowledge of algorithmic bias and advocacy for fairness shares WorkSync’s goal of ensuring the app’s features are equitable and serve a diverse user base. Her guidance in algorithms is critical for developing algorithms that don’t disproportionately impact any groups of workers. Additionally her avocation for accountability in the tech industry will also influence WorkSync to keep moving forward into creating a more inclusive work environment as well as encourage ethical and fair design processes.
+
+
+
+#   Item 4: Youtube Presentation URL
+
+https://youtu.be/e55QPjjIYTY
