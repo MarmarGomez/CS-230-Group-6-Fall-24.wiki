@@ -9,3 +9,5 @@
 5. Jeremy Werner. 2024. Navigating bias in AI hiring tools: The imperative for effective bias audits. (August 2024). Retrieved October 4th, 2024 https://babl.ai/navigating-bias-in-ai-hiring-tools-the-imperative-for-effective-bias-audits/#:~:text=The%20Critical%20Role%20of%20Bias%20Audits%20in%20HR&text=They%20serve%20multiple%20critical%20functions,or%20the%20decision-making%20processes. 
 
 6. Nielsen, J. (2024) Usability metrics, Nielsen Norman Group. Available at: https://www.nngroup.com/articles/usability-metrics/ (Accessed: 20 November 2024). 
+
+7. Voxco (2024) Process Improvement Survey Questions For Business Growth. Voxco.com, https://www.voxco.com/blog/process-improvement-survey-questions/#:~:text=Surveys%20are%20a%20powerful%20research,to%20improve%20processes%20and%20services.
