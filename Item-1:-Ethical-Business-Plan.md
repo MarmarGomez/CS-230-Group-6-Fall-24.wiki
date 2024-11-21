@@ -1,8 +1,3 @@
-
-
-***
-
-
 ##   A. Company Name
 WorkSync
 
