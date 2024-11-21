@@ -1,1 +1,3 @@
 1.  R. Allen, "Remote work productivity: Understanding challenges and opportunities," Proceedings of the ACM on Human-Computer Interaction, vol. 3, no. CSCW, pp. 1-22, 2022. Retrieved September 30th, 2024
+
+2. Liu, H. (2024) Vizio to pay $2.2 million to FTC, State of New Jersey to settle charges it collected viewing histories on 11 million smart televisions without users’ consent, Federal Trade Commission. Available at: https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million . Retrieved September 30th, 2024
