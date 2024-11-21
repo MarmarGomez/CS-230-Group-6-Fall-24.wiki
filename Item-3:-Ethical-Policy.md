@@ -1,4 +1,4 @@
-# A. Core Items
+## A. Core Items
 
   
 1. Transparency in Data Collection and Usage: At WorkSync, transparency is one of the guiding principles of our company. We are committed to constantly informing our users about what data is collected, how it will be used, and its purposes. Clear communication ensures employees understand that our app’s monitoring is not invasive and is designed to improve their productivity without infringing their privacy.
@@ -21,7 +21,7 @@
 6. Compliance with Labor and Privacy Regulations: WorkSync pledges to align with national and international labor laws and privacy standards, such as GDPR and CCPA. WorkSync will regularly conduct internal audits to ensure our operations and software comply with these regulations 
 
 
-# B. The Board
+## B. The Board
 
 1. Sataya Nadella - Mr. Nadella is a seasoned tech leader with experience in building and managing large scale software platforms. Through his leadership, Microsoft created remote working tools and cloud based systems like Microsoft Teams. Mr. Nadella’s expertise can help WorkSync in fostering more inclusive features in our app that align with our value in promoting fairness and productivity. Alongside his expertise in cloud technology, he will also provide insights into data storage solutions, to ensure our app operates efficiently and securely.
 
