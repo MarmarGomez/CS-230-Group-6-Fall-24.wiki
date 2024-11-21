@@ -27,7 +27,7 @@ Worksync’s mission is to bring a platform that enables great communication and
 3. Worksync will strive to achieve at least 80% employee satisfaction with the data transparency.
 
 ### C2 - Metrics:
-1. WorkSync will conduct weekly usability studies where an expert observer watches a subset of users (who’ve consented to the study) interact with the app and its features. It will mainly focus on user experience towards specific features of the app, and by the end of the observation participants will be given the following question to answer. They range from rating the usability of a specific feature to giving any feedback on any challenges they’ve encountered while using the app.
+1. WorkSync will conduct weekly usability studies where an expert observer watches a subset of users (who’ve consented to the study) interact with the app and its features. It will mainly focus on user experience towards specific features of the app, and by the end of the observation participants will be given the following question to answer. They range from rating the usability of a specific feature to giving any feedback on any challenges they’ve encountered while using the app [6].
 2. Worksync will measure the change in productivity every day to measure weather or not employee productivity is going up and to see how our constant changes in our product affect productivity.
 3. We would send out feedback questionnaires to the employees. These questionnaires would give the employees a chance to voice out any concerns or complaints about specific data being collected. If there are too many complaints, then changes in the data collected will have to be made.
 
