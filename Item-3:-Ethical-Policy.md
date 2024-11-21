@@ -1,4 +1,4 @@
-#   Item 3: Ethical Policy
+
 
   
 1. Transparency in Data Collection and Usage: At WorkSync, transparency is one of the guiding principles of our company. We are committed to constantly informing our users about what data is collected, how it will be used, and its purposes. Clear communication ensures employees understand that our app’s monitoring is not invasive and is designed to improve their productivity without infringing their privacy.
