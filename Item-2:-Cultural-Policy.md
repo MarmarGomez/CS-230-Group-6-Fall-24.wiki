@@ -1,4 +1,4 @@
-#    Item 2: Cultural Policy 
+
 
 ##   A. Core Values
 
