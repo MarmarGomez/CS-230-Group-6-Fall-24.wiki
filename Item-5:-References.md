@@ -7,3 +7,5 @@
 4. Bartot, Jay. (2022) Workplace Monitoring: 3 Steps to Balance Employee Productivity and Privacy. CFO.Com, www.cfo.com/news/workplace-monitoring-3-steps-to-balance-employee-productivity-and-privacy/654967/
 
 5. Jeremy Werner. 2024. Navigating bias in AI hiring tools: The imperative for effective bias audits. (August 2024). Retrieved October 4th, 2024 https://babl.ai/navigating-bias-in-ai-hiring-tools-the-imperative-for-effective-bias-audits/#:~:text=The%20Critical%20Role%20of%20Bias%20Audits%20in%20HR&text=They%20serve%20multiple%20critical%20functions,or%20the%20decision-making%20processes. 
+
+6. Nielsen, J. (2024) Usability metrics, Nielsen Norman Group. Available at: https://www.nngroup.com/articles/usability-metrics/ (Accessed: 20 November 2024). 
