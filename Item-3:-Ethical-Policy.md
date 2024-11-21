@@ -21,7 +21,7 @@
 6. Compliance with Labor and Privacy Regulations: WorkSync pledges to align with national and international labor laws and privacy standards, such as GDPR and CCPA. WorkSync will regularly conduct internal audits to ensure our operations and software comply with these regulations 
 
 
-#   B. The Board
+#   The Board
 
 1. Sataya Nadella - Mr. Nadella is a seasoned tech leader with experience in building and managing large scale software platforms. Through his leadership, Microsoft created remote working tools and cloud based systems like Microsoft Teams. Mr. Nadella’s expertise can help WorkSync in fostering more inclusive features in our app that align with our value in promoting fairness and productivity. Alongside his expertise in cloud technology, he will also provide insights into data storage solutions, to ensure our app operates efficiently and securely.
 
