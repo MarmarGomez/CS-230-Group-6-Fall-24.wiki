@@ -34,7 +34,7 @@ Worksync’s mission is to bring a platform that enables great communication and
 ### C3 - Ethical Impact(s)/Issue(s):
 1. One of the major issues would be a lack of consent for any studies done to try to improve the engagement of our product.
 2. Another major concern is the bias that the app could have when tracking productivity, the app may not take into account the various different work styles or personal situations of employees. Which could unfairly penalize employees for situations that are out of their control.
-3. Considering our OKR, in order to boost the efficiency and productivity by 25% we will need to gather a lot of data from the user. Such instances of this collection will be the type of apps used, key strokes, and daily trends. So with so much process of data needed in order to provide the best platform, some ethical issues that can arrive are privacy concerns and data leakage.
+3. Considering our OKR, in order to boost the efficiency and productivity by 25% we will need to gather a lot of data from the user [2]. Such instances of this collection will be the type of apps used, key strokes, and daily trends. So with so much process of data needed in order to provide the best platform, some ethical issues that can arrive are privacy concerns and data leakage.
 
 ### C4 - Ethical Safeguards:
 1. We will prompt users to weather or not they would like the be a part of this test in order to allow them to consent to being observed. In this way we will also try to be extremely transparent about what data we are collecting during the observation process and even allow users to opt-out midway through the observation process.
